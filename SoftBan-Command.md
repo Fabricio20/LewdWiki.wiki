@@ -1,7 +1,7 @@
 ### The SoftBan command
 **Description**: The `softban` command is used to quickly kick + delete messages from users directly from chat.
 
-**Usage**: `!sban <user|@users>`
+**Usage**: `!sban <user|@user>`
 
 **Aliases**: None<br>
 **Subcommands**: None (only params)
