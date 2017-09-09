@@ -28,6 +28,11 @@ To change a setting, please use the following command: `L!cfg set <setting> <val
 
 Where `<setting>` corresponds to any entry on the available settings table, and `<value>` is valid according to the same table.
 
+**Example**:
+```java
+L!cfg set Header Yuno02
+```
+
 **Currently available user settings**:
 
 | Setting | Default | Description                    | Valid Values               |
