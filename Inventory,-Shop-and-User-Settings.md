@@ -17,7 +17,7 @@ After you receive your search results, you may want to **take a look at the item
 
 >That's cool and all, but how do I buy the item?
 
-To purchase one of the items, first, make sure you have enough LewdCookies by using `L!profile`, after that, simply type in `L!shop buy <id>`, where id is the same id you used on the info command.
+To purchase one of the items, first, make sure you have enough LewdCookies by using `L!cookies`, after that, simply type in `L!shop buy <id>`, where id is the same id you used on the info command.
 
 >Item purchased, now how do I enable it?
 
