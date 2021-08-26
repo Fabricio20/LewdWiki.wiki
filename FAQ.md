@@ -37,6 +37,10 @@ This is the page for Frequently Asked Questions. Please note this page may not c
 **A**: Yes, and now with even more ways!<br><br>
 
 Monthly via Patreon: https://patreon.com/Fabricio20<br>
-One-Timer with Paypal: fabricio20r@hotmail.com<br>
-or BitCoin: 1LgWTH7FVd9KG4jQ3Mq8nFQjFbNby8ZSXB<br>
-or even Ethereum: 0x1838E3d7Eaa594324acFC14e90b86a67F91e1482<br>
+One-Timer with Paypal: `paypal@notfab.net`<br>
+or BitCoin: `1LgWTH7FVd9KG4jQ3Mq8nFQjFbNby8ZSXB`<br>
+or even Ethereum (ETH): `0x1838E3d7Eaa594324acFC14e90b86a67F91e1482`<br>
+or ETC: `0x1DeAe46b19a3319eCDe0586c40fD0AFb3E56f911`<br>
+or Zcash: `t1JJthzvqY3kn4qNy58FVQQ1XmNMg1pvbp7`<br>
+or XRP: `rw2ciyaNshpHe7bCHo4bRWq6pqqynnWKQg:::ucl:::2538827101`<br>
+or LTC: `MLjeH27TPDQJDDVHC45v4dEujePMesy2Np`<br>
